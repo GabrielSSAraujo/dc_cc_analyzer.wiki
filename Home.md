@@ -1,6 +1,10 @@
 # Contexto
 Este projeto faz parte do TCC do [Programa de Especialização em Software (PES)](https://embraer.com/br/pt/pes), uma iniciativa da Embraer em parceria com a Universidade Federal de Pernambuco (UFPE).
 
+# Demonstração
+
+Para visualizar uma demonstração de uso da ferramenta, acesse a página [Demonstração](https://github.com/GabrielSSAraujo/dc_cc_analyzer/wiki/Demonstra%C3%A7%C3%A3o).
+
 # Requisitos
 Visite a página [Requisitos](https://github.com/GabrielSSAraujo/dc_cc_analyzer/wiki/Requisitos) para acessar os requisitos da ferramenta.
 
